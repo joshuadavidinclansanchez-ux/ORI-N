@@ -1,0 +1,22 @@
+ORION v0.3.6 — Biblioteca manga separada por estados
+
+NOVEDADES
+- La biblioteca ahora tiene cuatro apartados independientes: En colección, Deseos, Completados y En pausa.
+- Cada apartado muestra su propio contador y solamente enseña las series de ese estado.
+- Al registrar una serie, ORION abre automáticamente el apartado que corresponde al estado seleccionado.
+- Al editar el estado de una serie, esta se mueve al apartado correspondiente.
+- Los mangas agregados a Deseos no reciben inventario de tomos ni se tratan como tomos que ya posees. El campo de inventario se desactiva en ese estado.
+- Las series y compras existentes se conservan. No se generan ni eliminan gastos al cambiar de apartado.
+
+CÓMO USAR LOS APARTADOS
+1. En Biblioteca manga, registra la serie y selecciona su estado.
+2. Si eliges En deseos, la serie aparecerá en Deseos y no contará como inventario propio.
+3. Para cambiarla de apartado, pulsa Editar serie y modifica su estado.
+4. Usa los cuatro botones de estado para consultar cada lista por separado.
+
+ACTUALIZACIÓN
+1. Conserva la carpeta anterior y exporta una copia de seguridad por precaución.
+2. Extrae esta versión en una carpeta nueva y abre index.html con Chrome.
+3. Si tus datos no aparecen automáticamente, importa la copia desde Configuración.
+
+Los datos siguen guardándose localmente en el navegador. Conserva tus copias de seguridad.
